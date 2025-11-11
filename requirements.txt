@@ -1,0 +1,6 @@
+chromadb==0.5.0
+langchain-text-splitters
+pandas
+numpy<2.0
+fastapi
+uvicorn
